@@ -9,41 +9,159 @@
     "channels": {
       "facebook": "6a83a801ccaf649a67c76d1e",
       "instagram": "6a84d80eccaf649a67d07968",
-      "youtube": "6a83a90eccaf649a67c77141 (connected but unused — needs video assets, none exist yet)"
+      "youtube": "6a83a90eccaf649a67c77141 (connected but unused \u2014 needs video assets, none exist yet)"
     }
   },
   "asset_library": [
-    {"file": "steal-this-text-1-spontaneous.png", "style": "steal-this-text-carousel", "status": "used_live", "used_at": "2026-08-19T14:00:00Z"},
-    {"file": "steal-this-text-2-romantic.png", "style": "steal-this-text-carousel", "status": "used_live", "used_at": "2026-08-18T23:15:00Z"},
-    {"file": "steal-this-text-3-playful.png", "style": "steal-this-text-carousel", "status": "drafted", "note": "ready, unused"},
-    {"file": "steal-this-text-4-makeup.png", "style": "steal-this-text-carousel", "status": "drafted", "note": "ready, unused"},
-    {"file": "full-battery-for-you.png", "style": "existing-photo-asset", "status": "drafted", "note": "ready, unused"},
-    {"file": "three-steps-explainer.png", "style": "existing-photo-asset", "status": "drafted", "note": "ready, unused; caption has stale '15 tabs' phrasing worth a copy pass"},
-    {"file": "stop-guessing.png", "style": "pil-generated-text-graphic", "status": "used_live", "used_at": "2026-08-20T14:00:00Z"},
-    {"file": "you-had-one-job.png", "style": "pil-generated-text-graphic", "status": "used_live", "used_at": "2026-08-18T23:15:00Z"},
-    {"file": "ad-you-had-one-job.png", "style": "canva-bold-blue-photo-ad", "status": "used_live", "used_at": "2026-08-20T22:00:00Z"},
-    {"file": "ad-stop-guessing.png", "style": "canva-bold-blue-photo-ad", "status": "available", "note": "never drafted — fresh inventory"},
-    {"file": "ad-bar-is-on-the-floor.png", "style": "canva-bold-blue-photo-ad", "status": "drafted", "note": "just drafted for tomorrow's proposed cycle"},
-    {"file": "ad-looks-like-you-tried.png", "style": "canva-bold-blue-photo-ad", "status": "available", "note": "never drafted — fresh inventory"},
-    {"file": "bernbach-1-black-couple.png", "style": "bernbach-minimalist", "status": "used_live", "used_at": "2026-08-19T22:00:00Z"},
-    {"file": "bernbach-2-asian-couple.png", "style": "bernbach-minimalist", "status": "drafted", "note": "ready, unused"},
-    {"file": "bernbach-3-latino-couple.png", "style": "bernbach-minimalist", "status": "used_live", "used_at": "2026-08-21T13:00:00Z"},
-    {"file": "bernbach-4-southasian-couple.png", "style": "bernbach-minimalist", "status": "drafted", "note": "ready, unused"},
-    {"file": "strategy1-founding-100.png", "style": "strategy-example-founding-scarcity", "status": "review_pending", "note": "NOT deployed to production yet. Copy claims 'after 100, everyone else pays' — needs a real founders-perk decision (build it for real, or soften the claim) before this can be drafted or scheduled. See pending_decisions."},
-    {"file": "strategy3-receipt-is-the-ad.png", "style": "strategy-example-real-screenshot", "status": "review_pending", "note": "NOT deployed to production yet. Uses real product screenshot (step-2.jpg) as the hero — has a minor stray-text artifact at the top edge that should be trimmed before use."}
+    {
+      "file": "steal-this-text-1-spontaneous.png",
+      "style": "steal-this-text-carousel",
+      "status": "used_live",
+      "used_at": "2026-08-19T14:00:00Z"
+    },
+    {
+      "file": "steal-this-text-2-romantic.png",
+      "style": "steal-this-text-carousel",
+      "status": "used_live",
+      "used_at": "2026-08-18T23:15:00Z"
+    },
+    {
+      "file": "steal-this-text-3-playful.png",
+      "style": "steal-this-text-carousel",
+      "status": "drafted",
+      "note": "ready, unused"
+    },
+    {
+      "file": "steal-this-text-4-makeup.png",
+      "style": "steal-this-text-carousel",
+      "status": "drafted",
+      "note": "ready, unused"
+    },
+    {
+      "file": "full-battery-for-you.png",
+      "style": "existing-photo-asset",
+      "status": "drafted",
+      "note": "ready, unused"
+    },
+    {
+      "file": "three-steps-explainer.png",
+      "style": "existing-photo-asset",
+      "status": "drafted",
+      "note": "ready, unused; caption has stale '15 tabs' phrasing worth a copy pass"
+    },
+    {
+      "file": "stop-guessing.png",
+      "style": "pil-generated-text-graphic",
+      "status": "used_live",
+      "used_at": "2026-08-20T14:00:00Z"
+    },
+    {
+      "file": "you-had-one-job.png",
+      "style": "pil-generated-text-graphic",
+      "status": "used_live",
+      "used_at": "2026-08-18T23:15:00Z"
+    },
+    {
+      "file": "ad-you-had-one-job.png",
+      "style": "canva-bold-blue-photo-ad",
+      "status": "used_live",
+      "used_at": "2026-08-20T22:00:00Z"
+    },
+    {
+      "file": "ad-stop-guessing.png",
+      "style": "canva-bold-blue-photo-ad",
+      "status": "available",
+      "note": "never drafted \u2014 fresh inventory"
+    },
+    {
+      "file": "ad-bar-is-on-the-floor.png",
+      "style": "canva-bold-blue-photo-ad",
+      "status": "drafted",
+      "note": "just drafted for tomorrow's proposed cycle"
+    },
+    {
+      "file": "ad-looks-like-you-tried.png",
+      "style": "canva-bold-blue-photo-ad",
+      "status": "available",
+      "note": "never drafted \u2014 fresh inventory"
+    },
+    {
+      "file": "bernbach-1-black-couple.png",
+      "style": "bernbach-minimalist",
+      "status": "used_live",
+      "used_at": "2026-08-19T22:00:00Z"
+    },
+    {
+      "file": "bernbach-2-asian-couple.png",
+      "style": "bernbach-minimalist",
+      "status": "drafted",
+      "note": "ready, unused"
+    },
+    {
+      "file": "bernbach-3-latino-couple.png",
+      "style": "bernbach-minimalist",
+      "status": "used_live",
+      "used_at": "2026-08-21T13:00:00Z"
+    },
+    {
+      "file": "bernbach-4-southasian-couple.png",
+      "style": "bernbach-minimalist",
+      "status": "drafted",
+      "note": "ready, unused"
+    },
+    {
+      "file": "strategy1-founding-100.png",
+      "style": "strategy-example-founding-scarcity",
+      "status": "review_pending",
+      "note": "NOT deployed to production yet. Copy claims 'after 100, everyone else pays' \u2014 needs a real founders-perk decision (build it for real, or soften the claim) before this can be drafted or scheduled. See pending_decisions."
+    },
+    {
+      "file": "strategy3-receipt-is-the-ad.png",
+      "style": "strategy-example-real-screenshot",
+      "status": "review_pending",
+      "note": "NOT deployed to production yet. Uses real product screenshot (step-2.jpg) as the hero \u2014 has a minor stray-text artifact at the top edge that should be trimmed before use."
+    }
   ],
   "live_schedule": [
-    {"due_at_utc": "2026-08-18T23:15:00Z", "style": "steal-this-text-carousel", "file": "steal-this-text-2-romantic.png"},
-    {"due_at_utc": "2026-08-18T23:15:00Z", "style": "pil-generated-text-graphic", "file": "you-had-one-job.png"},
-    {"due_at_utc": "2026-08-19T14:00:00Z", "style": "steal-this-text-carousel", "file": "steal-this-text-1-spontaneous.png"},
-    {"due_at_utc": "2026-08-19T22:00:00Z", "style": "bernbach-minimalist", "file": "bernbach-1-black-couple.png"},
-    {"due_at_utc": "2026-08-20T14:00:00Z", "style": "pil-generated-text-graphic", "file": "stop-guessing.png"},
-    {"due_at_utc": "2026-08-20T22:00:00Z", "style": "canva-bold-blue-photo-ad", "file": "ad-you-had-one-job.png"},
-    {"due_at_utc": "2026-08-21T13:00:00Z", "style": "bernbach-minimalist", "file": "bernbach-3-latino-couple.png"}
+    {
+      "due_at_utc": "2026-08-18T23:15:00Z",
+      "style": "steal-this-text-carousel",
+      "file": "steal-this-text-2-romantic.png"
+    },
+    {
+      "due_at_utc": "2026-08-18T23:15:00Z",
+      "style": "pil-generated-text-graphic",
+      "file": "you-had-one-job.png"
+    },
+    {
+      "due_at_utc": "2026-08-19T14:00:00Z",
+      "style": "steal-this-text-carousel",
+      "file": "steal-this-text-1-spontaneous.png"
+    },
+    {
+      "due_at_utc": "2026-08-19T22:00:00Z",
+      "style": "bernbach-minimalist",
+      "file": "bernbach-1-black-couple.png"
+    },
+    {
+      "due_at_utc": "2026-08-20T14:00:00Z",
+      "style": "pil-generated-text-graphic",
+      "file": "stop-guessing.png"
+    },
+    {
+      "due_at_utc": "2026-08-20T22:00:00Z",
+      "style": "canva-bold-blue-photo-ad",
+      "file": "ad-you-had-one-job.png"
+    },
+    {
+      "due_at_utc": "2026-08-21T13:00:00Z",
+      "style": "bernbach-minimalist",
+      "file": "bernbach-3-latino-couple.png"
+    }
   ],
   "pending_decisions": [
     "strategy1-founding-100: is the '100 founding members, free forever, then everyone pays' claim going to be real? If yes, needs a product/eng decision to actually flag the first 100 accounts. If no, soften the copy before it's used anywhere.",
-    "YouTube channel connected but idle — no video assets exist. Flag if video content becomes available.",
+    "YouTube channel connected but idle \u2014 no video assets exist. Flag if video content becomes available.",
     "NEW as of 2026-09-25: the product rebranded from SwoonPlans to 'Plan Glee' (planglee.com) in a multi-commit change that landed on main since the last cycle this engine reconciled against (commits 91c220c..1cbd354, merged via PR #9, 'Rebrand to Plan Glee'). CLAUDE.md now describes the product as Plan Glee throughout; robots.txt and llms.txt are already Plan Glee-branded. makeherswoon.com still resolves to this project and is still the email sender domain (admin@makeherswoon.com) until a planglee.com sender domain is verified in Resend, so existing asset image URLs (https://makeherswoon.com/social/<file>) still work mechanically. BUT this routine's own operating instructions (the scheduled-task prompt) and every drafted/available asset_library caption were written under the old SwoonPlans identity, with a plain-text CTA of 'MakeHerSwoon.com'. Before any further caption is drafted or any queued draft goes live, a human needs to decide: (a) should new captions say 'Plan Glee' / 'PlanGlee.com' instead of 'SwoonPlans' / 'MakeHerSwoon.com', and (b) do the already-drafted-but-unused assets (steal-this-text-3/4, full-battery-for-you, three-steps-explainer, bernbach-2/4, ad-bar-is-on-the-floor) need a caption or on-image text pass for the new brand name before they're safe to post. This engine has NOT drafted anything under either name this cycle pending that decision, separate from the ongoing Buffer API block below."
   ],
   "cycles": [
@@ -551,7 +669,12 @@
       "date": "2026-08-23",
       "drafted": null,
       "notes": "Third consecutive cycle blocked before any Buffer work: outbound network policy again denied access to api.buffer.com (curl CONNECT tunnel failed with 403; proxy status confirmed a connect_rejected entry for api.buffer.com:443 at 2026-08-23T10:09:00.016Z, detail 'gateway answered 403 to CONNECT (policy denial or upstream failure)'). Per proxy operating rules, org egress denials must be reported, not retried or routed around -- did not attempt any workaround. Could not query current Buffer drafts/scheduled posts, so asset_library/live_schedule below were NOT reconciled against live Buffer state this cycle, and no new draft was created. Available inventory (ad-stop-guessing.png, ad-looks-like-you-tried.png) means no new image generation was needed even if Buffer had been reachable. No files, images, or Buffer posts were touched this run beyond this log entry. This is the 3rd straight blocked cycle (2026-08-21, 2026-08-22, 2026-08-23) -- the api.buffer.com egress policy denial looks persistent, not transient; likely needs an allowlist change on the environment's network policy to unblock this routine."
+    },
+    {
+      "date": "2026-12-08",
+      "drafted": null,
+      "notes": "Cycle blocked before any Buffer work, same persistent block as every cycle since 2026-08-21: outbound network policy again denied access to api.buffer.com (curl -v on a POST to https://api.buffer.com showed the CONNECT tunnel answered HTTP/1.1 403 Forbidden, body 'agent proxy: no rule or network setting allows this host', connection then closed). Per /root/.ccr/README.md proxy operating rules, a 403 on CONNECT means the destination host is not allowed for this session and must be reported, not retried or routed around -- did not attempt any workaround beyond the single diagnostic call. Could not query current Buffer drafts/scheduled posts, so asset_library/live_schedule below were NOT reconciled against live Buffer state this cycle, and no new draft was created. Asset inventory unchanged (ad-stop-guessing.png, ad-looks-like-you-tried.png available; two items still review_pending on the founding-100 decision), so no new image generation was needed even if Buffer had been reachable -- drafting still requires Buffer API access regardless of image inventory. No new images generated, no Buffer posts touched. Also verified this cycle: found HEAD detached again at the prior push's commit (03ff9a9, matching origin/main exactly, no pipeline gap); checked out main and fast-forwarded cleanly (git merge --ff-only), no drift. Re-read CLAUDE.md this cycle: still describes the product as Plan Glee (planglee.com), rebranded from SwoonPlans in Sept 2026; makeherswoon.com still resolves and is still the email sender domain (admin@makeherswoon.com) pending a verified planglee.com sender domain in Resend. Confirmed the quiz-question-count copy gotcha (20, not 15) is unchanged, though no copy was drafted this cycle to check against it. The pending_decisions entry about whether Buffer captions/CTAs should switch from 'SwoonPlans'/'MakeHerSwoon.com' to 'Plan Glee'/'PlanGlee.com' remains open and unresolved -- no human decision yet, and this routine's own stored scheduled-task prompt still instructs drafting under the old SwoonPlans/MakeHerSwoon.com identity; if the Buffer block lifts before that prompt is updated, the next cycle would draft off-brand copy by default. Today, 2026-12-08, is 109 full days since the block began (2026-08-21) -- fifteen full weeks and four days, past the fifteen-week milestone (2026-12-04) and approaching the sixteen-week milestone (2026-12-11), three days out. The campaign's own deadline_utc (2026-08-21) remains passed, now by 109 full days with zero drafts produced since the block began. No new push notification sent this cycle: no change in status since the fifteen-week milestone notification on 2026-12-04 -- the Buffer block is unchanged and the rebrand decision is still open but not newly discovered, and today is not a planned milestone. Next planned notify point: sixteen full weeks (2026-12-11) if the Buffer block still holds and the rebrand decision remains open, sooner if either resolves or worsens."
     }
   ],
-  "last_updated_utc": "2026-12-07T10:15:00Z"
+  "last_updated_utc": "2026-12-08T10:15:00Z"
 }
